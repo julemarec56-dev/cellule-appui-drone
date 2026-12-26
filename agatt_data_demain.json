@@ -1,20 +1,14 @@
 {
-  "date": "2026-09-07",
-  "extracted_at": "2026-09-06T06:01:43.359861",
+  "date": "2026-12-27",
+  "extracted_at": "2026-12-26T12:00:35.889070",
   "TPJ": 1,
   "TPJ_noms": [
-    "DARCEL Séb"
-  ],
-  "TPN": 1,
-  "TPN_noms": [
     "HESLOUIS Séb"
   ],
-  "OLJ": 1,
-  "OLJ_noms": [
-    "LE MIGNANT Pie"
-  ],
-  "OLN": 1,
-  "OLN_noms": [
-    "GICQUEL Ben"
-  ]
+  "TPN": 0,
+  "TPN_noms": [],
+  "OLJ": 0,
+  "OLJ_noms": [],
+  "OLN": 0,
+  "OLN_noms": []
 }
