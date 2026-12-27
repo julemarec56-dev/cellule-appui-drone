@@ -1,14 +1,12 @@
 {
-  "date": "2026-12-26",
-  "extracted_at": "2026-12-26T11:59:04.362354",
+  "date": "2026-12-27",
+  "extracted_at": "2026-12-27T05:00:02.669914",
   "TPJ": 1,
   "TPJ_noms": [
     "HESLOUIS Séb"
   ],
-  "TPN": 1,
-  "TPN_noms": [
-    "SELO Ton"
-  ],
+  "TPN": 0,
+  "TPN_noms": [],
   "OLJ": 0,
   "OLJ_noms": [],
   "OLN": 0,
