@@ -1,10 +1,14 @@
 {
-  "date": "2026-12-30",
-  "extracted_at": "2026-12-30T05:00:02.696656",
-  "TPJ": 0,
-  "TPJ_noms": [],
-  "TPN": 0,
-  "TPN_noms": [],
+  "date": "2026-12-31",
+  "extracted_at": "2026-12-31T05:00:03.194165",
+  "TPJ": 1,
+  "TPJ_noms": [
+    "GRIHAULT Ste"
+  ],
+  "TPN": 1,
+  "TPN_noms": [
+    "DARCEL Séb"
+  ],
   "OLJ": 0,
   "OLJ_noms": [],
   "OLN": 0,
