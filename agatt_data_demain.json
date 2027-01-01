@@ -1,16 +1,18 @@
 {
-  "date": "2027-01-01",
-  "extracted_at": "2026-12-31T05:01:43.597511",
+  "date": "2027-01-02",
+  "extracted_at": "2027-01-01T05:01:15.011173",
   "TPJ": 1,
   "TPJ_noms": [
-    "AGNUS Vin"
+    "GRIHAULT Ste"
   ],
   "TPN": 1,
   "TPN_noms": [
-    "AGNUS Vin"
+    "GRIHAULT Ste"
   ],
-  "OLJ": 0,
-  "OLJ_noms": [],
+  "OLJ": 1,
+  "OLJ_noms": [
+    "GICQUEL Ben"
+  ],
   "OLN": 0,
   "OLN_noms": []
 }
