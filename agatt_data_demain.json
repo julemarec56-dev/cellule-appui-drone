@@ -1,18 +1,16 @@
 {
-  "date": "2027-01-02",
-  "extracted_at": "2027-01-01T05:01:15.011173",
+  "date": "2027-01-03",
+  "extracted_at": "2027-01-02T05:01:45.890188",
   "TPJ": 1,
   "TPJ_noms": [
-    "GRIHAULT Ste"
+    "FAVE Ber"
   ],
   "TPN": 1,
   "TPN_noms": [
-    "GRIHAULT Ste"
+    "SELO Ton"
   ],
-  "OLJ": 1,
-  "OLJ_noms": [
-    "GICQUEL Ben"
-  ],
+  "OLJ": 0,
+  "OLJ_noms": [],
   "OLN": 0,
   "OLN_noms": []
 }
